@@ -17,3 +17,14 @@ MAX_ADC_COUNT = pow(2, ADC_BITS) - 1
 
 VREF = args.vref
 bus = smbus.SMbus(1) #uhh idk how this will work for esp32 i'll just search later
+
+t = 0 #sets time to 0 to intialize, will eventually set up IRQ instead
+
+while True:
+    rd = bus.read_word_data(i2c_address, 0)
+
+    # "Exchange high and low bytes" - need to research more
+    data = ((rd & 0xFF) << 8) | ((rd & 0xFF00) >> 8)
+    # "Ignores two least significant bits" - I think I get this one but I need to do more research
+    data = data >> 2
+    # Breaking down line 66: 
