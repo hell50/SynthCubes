@@ -1,0 +1,16 @@
+Component,Description,Quantity,Price/Unit ($),Total price ($),Link
+,,,,,
+PCB,JLC PCB order,5,2.2,11,
+PCB Stencil,Stencil to Solder PCB in case I mess up,1,7.22,7.22,
+PCB Container,"3D Printed, just charging for material b/c I have printer",2,0.03,0.06,
+PCB + Stencil Shipping,Shipping Cost for the PCB and Stencil,1,26.82,26.82,
+,,,,,
+SSW-102-01-G-S ,1x02 PinSocket (DigiKey Order),3,0.62,1.86,https://www.digikey.com/en/products/detail/samtec-inc/SSW-102-01-G-S/1112105?s=N4IgTCBcDaIMpwOoFoCMAGMz2uQcWThAF0BfIA
+SSW-101-01-G-S ,1x01 PinSocket (DigiKey Order),6,0.47,2.82,https://www.digikey.com/en/products/detail/samtec-inc/SSW-101-01-G-S/1112106?s=N4IgTCBcDaIMpwOoFoCMAGVzPIOLLhAF0BfIA
+LM386N-1/NOPB,Amplifier IC,3,1.38,4.14,https://www.digikey.com/en/products/detail/texas-instruments/LM386N-1-NOPB/6284?s=N4IgTCBcDaIDIFkDMAOAbCAugXyA
+TC33X-2-103E ,10K Rotary SMD Potentiometer,3,0.29,0.87,https://www.digikey.com/en/products/detail/bourns-inc/TC33X-2-103E/612859?s=N4IgTCBcDaIC4GMDMSAeBaM6CMAGALAKYgC6AvkA
+RK73H1JTTD1002F,10 Ohm Resistor for the output,10,0.027,0.27,https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RK73H1JTTD1002F/9844954?s=N4IgTCBcDaIMYAsCWAHABAJwKYGck4BcB7DEAXQF8g
+GMC10X7R106K10NT,10 uF capacitor for coupling and other stuff,6,1.2,7.2,https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/GMC10X7R106K10NT/18151126?s=N4IgTCBcDaIMYAsCWAHABHAhizckBcB7AJxAF0BfIA
+UWD1C221MCL1GS ,220 uF capacitor for output,3,0.7,2.1,https://www.digikey.com/en/products/detail/nichicon/UWD1C221MCL1GS/2550591?s=N4IgTCBcDaIKoHUAiBGAwmMKCyaAyKA4gMogC6AvkA
+C0603C473K5RACTU ,0.047 uF capacitor for coupling,3,0.13,0.39,https://www.digikey.com/en/products/detail/kemet/C0603C473K5RACTU/2200870?s=N4IgTCBcDaIMIAYBsCDMcAsB2VBpArAEoCCcAKgKogC6AvkA
+Shipping,Get the parts to my home,1,4.99,4.99,
