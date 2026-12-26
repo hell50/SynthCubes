@@ -1,8 +1,8 @@
 Component,Description,Quantity,Price/Unit ($),Total price ($),Link
 ,,,,,
-PCB,JLC PCB order,5,2.2,11,
-PCB Stencil,Stencil to Solder PCB in case I mess up,1,7.22,7.22,
-PCB Container,"3D Printed, just charging for material b/c I have printer",2,0.03,0.06,
+PCB,JLC PCB order,5,2.2,11,https://cart.jlcpcb.com/shopcart/cart/,
+PCB Stencil,Stencil to Solder PCB in case I mess up,1,7.22,7.22,https://cart.jlcpcb.com/shopcart/cart/,
+PCB Container,"3D Printed, just charging for material b/c I have printer",2,0.03,0.06,https://cart.jlcpcb.com/shopcart/cart/,
 PCB + Stencil Shipping,Shipping Cost for the PCB and Stencil,1,26.82,26.82,
 ,,,,,
 SSW-102-01-G-S ,1x02 PinSocket (DigiKey Order),3,0.62,1.86,https://www.digikey.com/en/products/detail/samtec-inc/SSW-102-01-G-S/1112105?s=N4IgTCBcDaIMpwOoFoCMAGMz2uQcWThAF0BfIA
