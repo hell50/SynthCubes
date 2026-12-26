@@ -49,6 +49,10 @@ The original version was supposed to use a schmitt inverter with a capacitor and
 This is the supplementary, but necessary module for SC (SynthCubes) to function. It raises the voltage of the signal high enough so that a speaker can play it.  
 
 
+![ModuAmp CAD box](images/ModuAmpBox.png)
+![ModuAmp PCB container](images/ModuAmpPCB.png)  
+
+
 ## In Progress / Future Modules  
 
 
