@@ -1,0 +1,40 @@
+# SynthCubes
+  
+### Welcome to my repository, internet prowler...
+  
+## Some Pictures:  
+
+![alt](path)
+![alt](path)
+![alt](path)
+![alt](path)  
+
+**By repleKKa / Tima K**  
+
+![DragonLogo](images/DragonSKlogo.jpeg)  
+
+
+### Now the serious stuff trust...  (A.K.A. a general explanation)
+
+
+## What *this* Is  
+
+
+*This* is a modular synthesizer. It's really that simple. Every part is split and separate, down to the mixer and oscillator. I guess you could call it a Mini Moog Modular.  
+
+
+## How to Use  
+
+
+All you need to star is the oscillator module, and the amp or ADC (currently in progress) module. Just hook the output of the oscillator (currently being reworked to use 555) to the amp or the ADC. If using the ADC, you will have to deal with output management yourself.
+
+## Why I made *this*  
+
+
+I made this because of [#Fallen @ Hackclub](https://fallen.hackclub.com), 
+  
+[^1]: Method is not yet devloped to load shell or HHO  
+
+## Image Sources  
+
+- Me
